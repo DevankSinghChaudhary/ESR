@@ -6,4 +6,4 @@ Extravehicular-Activity Situation Recovery is a system that performs recovery fo
 outside the space stations or their respective crafts.
 
 # LICENSE
-MIT
+[MIT](https://github.com/DevankSinghChaudhary/esr?tab=MIT-1-ov-file)
